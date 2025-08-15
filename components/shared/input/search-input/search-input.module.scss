@@ -1,0 +1,39 @@
+.container {
+  width: 100%;
+}
+.inputContainer {
+  width: 100%;
+  position: relative;
+  // height: 40px;
+  color: var(--neutral06);
+  border-radius: 15px;
+  background-color: var(--neutral02);
+  // margin-top: 10;
+  display: flex;
+  align-items: center;
+}
+.icon {
+  position: absolute;
+  margin-left: 16px;
+}
+.input {
+  // height: 40px;
+  width: 100%;
+  padding-block: 16px;
+  padding-inline: 42px 18px;
+  color: var(--neutral06);
+  border-radius: 12px;
+  background-color: var(--neutral02);
+  border-top-style: hidden;
+  border-right-style: hidden;
+  border-left-style: hidden;
+  border-bottom-style: hidden;
+  outline: none;
+}
+.input:focus {
+  outline: none;
+  border: 1px solid var(--neutral06);
+}
+.no-outline:focus {
+  outline: none;
+}
